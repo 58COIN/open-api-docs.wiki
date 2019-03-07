@@ -5,10 +5,9 @@
 * 代码示例
 
 # 定期合约 行情，交易Rest API
-* Rest API简介
+* [Rest API简介](https://github.com/58COIN/open-api-docs/wiki/Regular-Introduction)
 * [签名验证](https://github.com/58COIN/open-api-docs/wiki/Signature-Authentication)
 * 接口说明
-* 错误代码
 * 示例代码
 
 
