@@ -8,6 +8,7 @@
 * Rest API简介
 * [签名验证](https://github.com/58COIN/open-api-docs/wiki/Signature-Authentication)
 * 接口说明
+* 错误代码
 * 示例代码
 
 
