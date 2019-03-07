@@ -6,7 +6,7 @@
 
 # 定期合约 行情，交易Rest API
 * Rest API简介
-* 签名验证
+* [签名验证](https://github.com/58COIN/open-api-docs/wiki/Signature-Authentication)
 * 接口说明
 * 示例代码
 
