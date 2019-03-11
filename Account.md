@@ -59,8 +59,6 @@
 | available    | decimal | 可用金额  |
 | hold         | decimal | 冻结金额  |
 | status       | int    | 状态, 0-正常,1-冻结 |
-| createdDate  | long       | 创建时间  |
-| modifyDate   | long       | 修改时间  |
 
 
 ### 返回结果:
@@ -76,9 +74,7 @@
             "currencyName": "USDT",
             "available": 9983.836719666815,
             "hold": 0,
-            "status": 0,
-            "createdDate": 1550462236000,
-            "modifyDate": 1550462236000
+            "status": 0
         }
     ]
 }
