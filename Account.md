@@ -23,12 +23,12 @@
 
 ### 参数:
 
-| 参数名        | 类型  | 必填  | 说明 |
-| ------------ |:------:| -----:| :-----:|
-| currencyName    | String    | true  | 币种名称 |
-| triggerSiteId         | int    | true  | 转出站点ID               |
-| targetSiteId    | int | true | 转入站点ID             |
-| amount    | string | true | 转账金额   |
+| 参数名        | 类型  | 必填  | 描述 |取值范围 |
+| ------------ |:------:| -----:| :-----:|:-----:|
+| currencyName    | String    | true  | 币种名称 |USDT等（根据开放业务线而定） |
+| triggerSiteId         | int    | true  | 转出站点ID               | |
+| targetSiteId    | int | true | 转入站点ID             | |
+| amount    | string | true | 转账金额   | |
 
 ### 返回结果:
 
@@ -51,16 +51,16 @@
 | siteId       | int    | true  | 站点（账户）ID |
 
 ### 返回数据说明:
-| 参数名        | 类型        | 说明    | 取值范围 |
-| ------------ |:----------:| -------:| :-----:|
-| id           | long       |  唯一标识   |  |
-| userId       | long       |  用户ID  |   |
-| currencyName   | String    | 币种名称   |  |
-| available    | decimal | 可用金额  |  |
-| hold         | decimal | 冻结金额  |  |
-| status       | int    | 状态     | 0-正常,1-冻结 |
-| createdDate  | long       | 创建时间  |  |
-| modifyDate   | long       | 修改时间  |  |
+| 参数名        | 类型        | 描述    | 
+| ------------ |:----------:| -------:| 
+| id           | long       |  唯一标识   |
+| userId       | long       |  用户ID  |
+| currencyName   | String    | 币种名称   |
+| available    | decimal | 可用金额  |
+| hold         | decimal | 冻结金额  |
+| status       | int    | 状态, 0-正常,1-冻结 |
+| createdDate  | long       | 创建时间  |
+| modifyDate   | long       | 修改时间  |
 
 
 ### 返回结果:
