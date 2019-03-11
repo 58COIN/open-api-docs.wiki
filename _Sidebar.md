@@ -11,8 +11,8 @@
 
 # 定期合约 行情，交易Rest API
 * [Rest API简介](https://github.com/58COIN/open-api-docs/wiki/Regular-Introduction)
-* [签名验证](https://github.com/58COIN/open-api-docs/wiki/Signature-Authentication)
 * [响应说明](https://github.com/58COIN/open-api-docs/wiki/Response-Code)
+* [签名验证](https://github.com/58COIN/open-api-docs/wiki/Signature-Authentication)
 * [API Reference](https://github.com/58COIN/open-api-docs/wiki/Regular-API-Reference)
 * 示例代码
 
