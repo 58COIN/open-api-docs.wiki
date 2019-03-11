@@ -9,12 +9,10 @@
 
 | 账户id     | 账户名称     | 
 | ----------|:----------:| 
-|    1      | 币币账户    | 
-|    2      | 算力账户    |       
+|    1      | 币币账户    |        
 |    3      | 充值提现账户 |       
 |    6      | OTC账户    |       
-|    7      | 数字合约账户 |
-|    9      | 融资融币账户 |       
+|    7      | 数字合约账户 |     
 |    10     | 抵押贷款账户 |
 |    11     | USDT合约账户|
 |    12     | 定期合约账户 |
@@ -27,11 +25,9 @@
 
 | 参数名        | 类型  | 必填  | 说明 |
 | ------------ |:------:| -----:| :-----:|
-| currencyId    | int    | true  | 币种ID |
+| currencyName    | String    | true  | 币种名称 |
 | triggerSiteId         | int    | true  | 转出站点ID               |
-| triggerComment        | string | false | 转出站点附加信息(杠杆账户时为产品id)  |
 | targetSiteId    | int | true | 转入站点ID             |
-| targetComment          | string    | false | 转入站点附加信息(杠杆账户时为产品id)   |
 | amount    | string | true | 转账金额   |
 
 ### 返回结果:
@@ -59,7 +55,7 @@
 | ------------ |:----------:| -------:| :-----:|
 | id           | long       |  唯一标识   |  |
 | userId       | long       |  用户ID  |   |
-| currencyId   | int    | 币种ID   |  |
+| currencyName   | String    | 币种名称   |  |
 | available    | decimal | 可用金额  |  |
 | hold         | decimal | 冻结金额  |  |
 | status       | int    | 状态     | 0-正常,1-冻结 |
@@ -77,22 +73,12 @@
         {
             "id": 7747,
             "userId": 20023617,
-            "currencyId": 1,
+            "currencyName": "USDT",
             "available": 9983.836719666815,
             "hold": 0,
             "status": 0,
             "createdDate": 1550462236000,
             "modifyDate": 1550462236000
-        },
-        {
-            "id": 12118,
-            "userId": 20023617,
-            "currencyId": 183,
-            "available": 100,
-            "hold": 0,
-            "status": 0,
-            "createdDate": 1551767300000,
-            "modifyDate": 1551767300000
         }
     ]
 }
