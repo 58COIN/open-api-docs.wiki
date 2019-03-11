@@ -66,7 +66,7 @@ AccessKeyId=089cf604-7b87-4b13-b806-eaadb67c8b70&SignatureMethod=HmacSHA256&Sign
 ```
 
 #### 示例 2: 所有参数通过 query body 发送
-* 前三步跟 [示例1](#示例 1: 所有参数通过 query string 发送) 相同
+* 前三步跟 [示例1](#示例-1:-所有参数通过-query-string-发送) 相同
 * curl 调用
 
 ```
