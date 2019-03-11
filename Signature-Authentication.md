@@ -15,7 +15,7 @@
 
 
 # 签名细节
-###一个需要签名的请求由以下几部分组成
+### 一个需要签名的请求由以下几部分组成
 * 访问密钥（AccessKeyId） 创建的 API-key
 * 签名方法（SignatureMethod） 用户计算签名的基于哈希的协议，此处使用 HmacSHA256
 * 签名版本（SignatureVersion） 签名协议的版本，此处使用2
