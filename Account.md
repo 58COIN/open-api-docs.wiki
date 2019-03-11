@@ -62,7 +62,7 @@
 | currencyId   | int    | 币种ID   |  |
 | available    | decimal | 可用金额  |  |
 | hold         | decimal | 冻结金额  |  |
-| status       | int    | 状态     | 0-正常,1-冻结,-1-删除 |
+| status       | int    | 状态     | 0-正常,1-冻结 |
 | createdDate  | long       | 创建时间  |  |
 | modifyDate   | long       | 修改时间  |  |
 
