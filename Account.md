@@ -33,7 +33,6 @@
 | targetSiteId    | int | true | 转入站点ID             |
 | targetComment          | string    | false | 转入站点附加信息(杠杆账户时为产品id)   |
 | amount    | string | true | 转账金额   |
-| swapsForce    | int| false | 掉期账户，swapForce为0时，该币种有持仓不能转出；swapForce为1的情况下可以转出可用资金的63%；usdt账户和定期账户，swapForce为1的情况下可以转出可用资金的83%,swapForce为0时,不做限制 |
 
 ### 返回结果:
 
