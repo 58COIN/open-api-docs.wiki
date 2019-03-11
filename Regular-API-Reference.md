@@ -1,16 +1,17 @@
 ## 定期合约产品列表
-* 定期合约名称带有最终交割日期，交割后名称也会随之改变
+* 定期合约名称带有最终交割日期，交割后名称也会随着改变
 * 最新合约列表以合约列表接口为准 '/v1/regular/contract/list'
 
-| 合约名称 | 合约Id | 币种Id(currencyId) |
-| ----- |:------: | :------: | 
-| BTC0726 | 2001 | 1   |
-| EOS0726 | 2002 | 22  |
-| ETH0726 | 2003 | 3   |
-| LTC0726 | 2004 | 2   |
-| XRP0726 | 2005 | 191 |
-| ETC0726 | 2006 | 6   |
-| TRX0726 | 2007 | 9   |
+| 合约名称 | 合约Id |
+| -----   |:-----:|
+| BTC0726 | 2001  |
+| EOS0726 | 2002  |
+| ETH0726 | 2003  |
+| LTC0726 | 2004  |
+| XRP0726 | 2005  |
+| ETC0726 | 2006  |
+| TRX0726 | 2007  |
+
 
 ## 接口列表
 
@@ -21,7 +22,6 @@
 |市场行情  | [/v1/regular/market/kline](#K线数据)  |GET| K线数据  |N|
 |市场行情  | [/v1/regular/market/ticker/list](#最新成交数据列表)  |GET|  最新成交数据列表 |N|
 |市场行情  | [/v1/regular/market/depth](#深度数据)  |GET|  深度数据 |N|
-|账户     | [/v1/regular/account/wallet](#用户钱包) |GET| 用户钱包  |Y|
 |账户     | [/v1/regular/account/asset](#用户资产)  |GET|  用户资产 |Y|
 |交易     | [/v1/regular/order/place](#下单)  |POST|  下单 |Y|
 |交易     | [/v1/regular/order/cancel](#撤单)  |POST|  撤单 |Y|
@@ -35,9 +35,11 @@
 |计划委托  | [/v1/regular/order/plan/cancel/batch](#计划委托批量撤单)  |POST| 计划委托批量撤单  |Y|
 |计划委托  | [/v1/regular/order/plan/list](#计划委托单列表)  |GET| 计划委托单列表  |Y|
 
+
 ### 合约列表
 
 > GET /v1/regular/contract/list
+
 
 #### 返回数据说明：
 
@@ -46,8 +48,6 @@
 | id  |  long  | 合约ID   |  |
 | name  |  string  | 合约名称 |  |
 | unit  |  string  | 计价单位 |  |
-| currencyId  |  long  | 币种ID |  |
-| quoteCurrencyId  |  long  | 计价货币ID |  |
 | value  |  decimal  | 合约乘数，例如 一手=0.1个btc |  |
 | maxLeverage  |  int  | 合约最大杠杆 |  |
 | maintenanceMarginRate  |  decimal  | 维持保证金率 |  |
@@ -63,6 +63,7 @@
 
 #### 返回结果:
 
+
 ```
 {
 	"code": 0,
@@ -71,8 +72,6 @@
 		"id": 2001,
 		"name": "BTC",
 		"unit": "usdt",
-		"currencyId": 1,
-		"quoteCurrencyId": 8,
 		"value": 1,
 		"maxLeverage": 100,
 		"maintenanceMarginRate": 0.005,
@@ -89,9 +88,13 @@
 }
 ```
 
+
+
 ### 结算列表
 
-> GET /v1/regular/guide/settlement/list
+>GET /v1/regular/guide/settlement/list
+
+
 
 #### 参数:
 
@@ -136,9 +139,10 @@
 }
 ```
 
+
 ### K线数据
 
-> GET /v1/regular/market/kline
+>GET /v1/regular/market/kline
 
 #### 参数:
 
@@ -162,6 +166,7 @@
 | productId     | string | 合约ID |  |
 | type     | string | K线类型 |0:1分钟 1:5分钟 2:15分钟 |
 | time     | string | 时间 |  |
+
 
 #### 返回结果:
 
@@ -195,6 +200,9 @@
 }
 ```
 
+
+
+
 ### 最新成交数据列表
 
 > GET /v1/regular/market/ticker/list  
@@ -223,6 +231,8 @@
 | time     | long | 时间 |  |
 
 #### 返回结果:
+
+
 
 ```
 {
@@ -274,14 +284,21 @@
 }
 ```
 
+
+
+
+
+
 ### 深度数据
 > GET /v1/regular/market/depth  
+
 
 #### 参数:
 
 | 参数名        | 类型  | 必填  | 描述 | 默认值 |取值范围
 | ------------ |:----:| -----:| :-----:| -----:| :-----:|
 | contractId     | long | true | 合约ID |  
+               
 
 #### 返回数据说明:
 
@@ -290,7 +307,11 @@
 | bids     | long | 买价，[价格，数量] |  
 | asks     | long | 卖价，[价格，数量] |  
 
+
+
 #### 返回结果:
+
+
 
 ```
 {
@@ -312,35 +333,7 @@
 }
 ```
 
-### 用户钱包
 
-> GET /v1/regular/account/wallet
-
-#### 返回数据说明:
-
-| 参数名        | 类型  | 描述  | 取值范围 |
-| ------------ |:----:| -----| :-----:|
-| id         | long  | id |  | 
-| userId     | long  | 用户ID |  |
-| currencyId | long  | 计价币种ID |  |
-| balance    | decimal  | 余额 |  |
-| hold       | decimal  | 冻结 |  |
-
-#### 返回结果:
-
-```
-{
-    "code": 0,
-    "message": null,
-    "data": {
-        "id": 335090325775466496,
-        "userId": 100054,
-        "currencyId": 8,
-        "balance": 6.432,
-        "hold": 13.568
-    }
-}
-```
 
 ### 用户资产
 
@@ -366,6 +359,7 @@
 
 #### 返回结果:
 
+
 ```
 {
     "code": 0,
@@ -381,6 +375,7 @@
     }
 }
 ```
+
 
 ### 下单
 
@@ -405,6 +400,8 @@
 
 #### 返回结果:
 
+ 
+ 
 ```
 {
     "code":0,
@@ -414,6 +411,7 @@
     }
  }
 ```
+
 
 ## 撤单
 
@@ -428,6 +426,7 @@
 
 ### 返回结果:
 
+ 
 ```
 {
     "code": 0,
@@ -435,6 +434,8 @@
     "data": {}
 }
 ```
+
+
 
 ### 批量撤单
 
@@ -446,7 +447,9 @@
 | ------------ |:------:| -----:| :-----| -----:| :-----:|
 | contractId   | long    | false  | 合约ID (不传，则是撤销全部订单)   |
 
+
 #### 返回结果:
+
 
 ```
 {
@@ -455,11 +458,14 @@
     "data": {}
 }
 ```
+
+
 
 ### 一键全平
 
 > POST /v1/regular/order/close/all
 
+
 #### 返回结果:
 
 ```
@@ -469,6 +475,8 @@
     "data": {}
 }
 ```
+
+
 
 ### 委托单列表
 
@@ -508,6 +516,8 @@
 
 ### 返回结果:
 
+ 
+
 ```
 {
     "code": 0,
@@ -534,6 +544,8 @@
     }]
 }
 ```
+
+
 
 ## 成交记录
 
@@ -569,6 +581,7 @@
 
 ### 返回结果:
 
+
 ```
 {
     "code": 0,
@@ -592,6 +605,9 @@
     }]
 }
 ```
+
+
+
 
 ### 用户仓位列表
 
@@ -623,7 +639,9 @@
 | createdDate       | long    | 创建时间  |
 | modifyDate        | long    | 更新时间  |
 
+
 #### 返回结果:
+
 
 ```
 {
@@ -673,7 +691,10 @@
 | type         | int    | true  | 价格类型 | | 1:限价 2:市价 |
 | price        | string | false | 挂单执行价格，限价时必传 |
 
+
+
 #### 返回结果:
+
 
 ```
 {
@@ -682,6 +703,7 @@
     "data": {}
 }
 ```
+
 
 ###  计划委托撤单
 
@@ -695,6 +717,8 @@
 
 #### 返回结果:
 
+
+
 ```
 {
     "code": 0,
@@ -702,6 +726,8 @@
     "data": {}
 }
 ```
+
+
 
 ## 计划委托批量撤单
 
@@ -725,6 +751,10 @@
 }
 ```
 
+
+
+
+
 ### 计划委托单列表
 
 > GET /v1/regular/order/plan/list
@@ -745,7 +775,7 @@
 | contractName    | string | 合约名称 |   |
 | priceType    | int | 类型 |  1:限价 2:市价  |
 | side    | int | 仓位方向 | 1:多仓 2:空仓  |
-| mode    | int | 委托单类型   | 1:止盈单 2:止损单 3:计划委托单 |
+| mode    | int | 委托单类型   | 1:止盈单 2:止损单 |
 | size    | int | 下单数量 |   |
 | triggerPrice    | int | 触发价格 |   |
 | price    | decimal | 挂单价格 |   |
@@ -756,6 +786,7 @@
 | modifyDate    | long | 更新时间 |   |
 
 #### 返回结果:
+
 
 ```
 {
