@@ -4,7 +4,7 @@
 * 目前不对 API-key 做具体的权限划分，API-key 拥有开放 API 之内的所有操作权限
 * API-key 与 API-secret 的内容大小写敏感
 * 如果接口需要鉴权 ，应当在HTTP头中以 `X-58COIN-APIKEY` 参数传递API-key
-* 调用需要鉴权的接口时，除了接口本身所需的参数外，还需要在请求头中传递签名参数 `Signature`，
+* 调用需要鉴权的接口时，除了接口本身所需的参数外，还需要在请求头中传递签名参数 `Signature`
 * 签名使用 `HMAC SHA256` 算法. API-key 所对应的 API-Secret 作为 `HMAC SHA256` 的密钥，其他所有参数作为 `HMAC SHA256` 的操作对象，得到的输出即为签名
 * 签名大小写不敏感
 
