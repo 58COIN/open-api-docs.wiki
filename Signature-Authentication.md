@@ -22,7 +22,7 @@
 * 时间戳（Timestamp） 发出请求时刻的 UNIX 时间戳（毫秒）
 * 参数 每个接口都有自己的参数定义
 
-###签名示例
+### 签名示例
 > POST /v1/regular/order/place 的示例
 
 以下演示 linux bash 环境下使用 echo openssl 和 curl 工具实现的一个调用接口下单的示例。API-key、API-secret仅供示范
@@ -42,33 +42,33 @@
 #### 示例 1: 所有参数通过 query string 发送
 * queryString: 
 
-    ```
-    contractId=2001&type=2&side=1&size=1
-    ```
+```
+contractId=2001&type=2&side=1&size=1
+```
 
 * 补全需要参与签名的参数并按照ASCII码的顺序对参数名进行排序：
 
-    ```
+```
 AccessKeyId=089cf604-7b87-4b13-b806-eaadb67c8b70&SignatureMethod=HmacSHA256&SignatureVersion=2&Timestamp=1551084749915&contractId=2001&side=1&size=1&type=2
-    ```
+```
 
 * HMAC SHA256 签名:
 
-    ```
-    [linux]$ echo -n "AccessKeyId=089cf604-7b87-4b13-b806-eaadb67c8b70&SignatureMethod=HmacSHA256&SignatureVersion=2&Timestamp=1551084749915&contractId=2001&side=1&size=1&type=2" | openssl dgst -sha256 -hmac "CE5DB7F718510CF47D73AF75D3CDF3B6"
-    (stdin)=617cfbed0db129bc27feca8adedb829e5294f0c81ac3408067479fc4ecfd276b
-    ```
+```
+[linux]$ echo -n "AccessKeyId=089cf604-7b87-4b13-b806-eaadb67c8b70&SignatureMethod=HmacSHA256&SignatureVersion=2&Timestamp=1551084749915&contractId=2001&side=1&size=1&type=2" | openssl dgst -sha256 -hmac "CE5DB7F718510CF47D73AF75D3CDF3B6"
+(stdin)=617cfbed0db129bc27feca8adedb829e5294f0c81ac3408067479fc4ecfd276b
+```
 
 * curl 调用
 
-    ```
+```
 [linux]$ curl -H "X-58COIN-APIKEY:089cf604-7b87-4b13-b806-eaadb67c8b70" -H "Timestamp:1551084749915" -H "Signature:617cfbed0db129bc27feca8adedb829e5294f0c81ac3408067479fc4ecfd276b" -X POST 'https://api.58coin.com/v1/regular/order/place?contractId=2001&type=2&side=1&size=1'
-    ```
-    
+```
+
 #### 示例 2: 所有参数通过 query body 发送
 * 前三步跟 [示例1](#示例-1:-所有参数通过-query-string-发送) 相同
 * curl 调用
 
-    ```
+```
 [linux]$ curl -H "X-58COIN-APIKEY:089cf604-7b87-4b13-b806-eaadb67c8b70" -H "Timestamp:1551084749915" -H "Signature:617cfbed0db129bc27feca8adedb829e5294f0c81ac3408067479fc4ecfd276b" -X POST 'https://api.58coin.com/v1/regular/order/place' -d 'contractId=2001&type=2&side=1&size=1'
-    ```
+```
