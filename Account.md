@@ -5,18 +5,6 @@
 | 账户         | /v1/account/transfer/request    | POST     | 转账    |
 | 账户         | /v1/account/assets/sites        | GET      | 资产查询 |
 
-## 站点（账户）列表说明
-
-| 账户id     | 账户名称     | 
-| ----------|:----------:| 
-|    1      | 币币账户    |        
-|    3      | 充值提现账户 |       
-|    6      | OTC账户    |       
-|    7      | 数字合约账户 |     
-|    10     | 抵押贷款账户 |
-|    11     | USDT合约账户|
-|    12     | 定期合约账户 |
-
 ## 转账接口
 
 > POST /v1/account/transfer/request
@@ -25,7 +13,7 @@
 
 | 参数名        | 类型  | 必填  | 描述 |取值范围 |
 | ------------ |:------:| -----:| :-----:|:-----:|
-| currencyName    | String    | true  | 币种名称 |USDT等（根据开放业务线而定） |
+| currencyName    | String    | true  | 币种名称 |USDT等（参考[基础数据](https://github.com/58COIN/open-api-docs/wiki/base-data)） |
 | triggerSiteId         | int    | true  | 转出站点ID               | |
 | targetSiteId    | int | true | 转入站点ID             | |
 | amount    | string | true | 转账金额   | |
