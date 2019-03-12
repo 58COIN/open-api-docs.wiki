@@ -1,7 +1,6 @@
 # 快速开始
 * [Rest API简介](https://github.com/58COIN/open-api-docs/wiki/Regular-Introduction)
 * [WebSocket API简介](https://github.com/58COIN/open-api-docs/wiki/WebSocket%E7%AE%80%E4%BB%8B)
-* [响应说明](https://github.com/58COIN/open-api-docs/wiki/Response-Code)
 * [签名验证](https://github.com/58COIN/open-api-docs/wiki/Signature-Authentication)
 
 # 基础信息
