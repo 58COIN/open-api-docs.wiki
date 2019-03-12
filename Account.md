@@ -13,9 +13,9 @@
 
 | 参数名        | 类型  | 必填  | 描述 |取值范围 |
 | ------------ |:------:| -----:| :-----:|:-----:|
-| currencyName    | String    | true  | 币种名称 |USDT等（参考[基础数据](https://github.com/58COIN/open-api-docs/wiki/base-data)） |
-| triggerSiteId         | int    | true  | 转出站点ID               | |
-| targetSiteId    | int | true | 转入站点ID             | |
+| currencyName    | String    | true  | 币种名称 |USDT等（参考 [基础数据](https://github.com/58COIN/open-api-docs/wiki/base-data)） |
+| triggerSiteId         | int    | true  | 转出站点ID               |参考 [基础数据](https://github.com/58COIN/open-api-docs/wiki/base-data) |
+| targetSiteId    | int | true | 转入站点ID             |参考 [基础数据](https://github.com/58COIN/open-api-docs/wiki/base-data) |
 | amount    | string | true | 转账金额   | |
 
 ### 返回结果:
@@ -36,7 +36,7 @@
 
 | 参数名        | 类型    | 必填  | 描述          |
 | ------------ |:------:| -----:| :-----------:|
-| siteId       | int    | true  | 站点（账户）ID |
+| siteId       | int    | true  | 站点（账户）ID （参考 [基础数据](https://github.com/58COIN/open-api-docs/wiki/base-data)）|
 
 ### 返回数据说明:
 | 参数名        | 类型        | 描述    | 
