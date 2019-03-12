@@ -2,10 +2,10 @@
 * [Rest API简介](https://github.com/58COIN/open-api-docs/wiki/Regular-Introduction)
 * [WebSocket API简介](https://github.com/58COIN/open-api-docs/wiki/WebSocket%E7%AE%80%E4%BB%8B)
 * [签名验证](https://github.com/58COIN/open-api-docs/wiki/Signature-Authentication)
+* [访问限制](https://github.com/58COIN/open-api-docs/wiki/access-limit)
 
 # 基础信息
 * [基础数据](https://github.com/58COIN/open-api-docs/wiki/base-data)
-* [访问限制](https://github.com/58COIN/open-api-docs/wiki/access-limit)
 
 # 账户相关
 * [API Reference](https://github.com/58COIN/open-api-docs/wiki/Account)
