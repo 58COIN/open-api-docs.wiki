@@ -8,7 +8,7 @@
 
 ## 心跳
 
-WebSocket API 支持双向心跳，无论是 Server 还是 Client 都可以发起 ping message，对方返回 pong message。
+WebSocket API 支持单向心跳，Client 发起 ping message，Server 返回 pong message。
 
 **WebSocket Client 发送心跳：**
 
