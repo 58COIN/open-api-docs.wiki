@@ -2,13 +2,17 @@
 
 ## 产品介绍
 
-| 业务线      |        业务线标识                  |  产品  | 是否已开放 |
+| 业务线      |        业务线标识                  |  产品链接  | 是否已开放 |
 | ------------|:--------------------------------:| --------:| :-----:|
 |  定期合约    |  regular   |[定期合约列表](https://github.com/58COIN/open-api-docs/wiki/Regular-API-Reference#定期合约产品列表) | Y |
 |  USDT合约   | usdt     | [USDT合约列表]()  | N |
-
+|  数字合约   | swap     | [数字合约列表]()  | N |
+|  币币交易   | spot     | [币币产品列表]()  | N |
 
 # Stream 行情接口详细定义
+
+**关键词**
+1. product代表[合约ID](#产品介绍)
 
 ## 按product的Ticker
 按product逐秒刷新的ticker信息
@@ -119,8 +123,13 @@ min -> 分钟; hour -> 小时; day -> 天; week -> 周;
 
 具体鉴权规则，请参考”鉴权规则“
 
+**关键词**
+1. business代表[业务线标识](#产品介绍)
+
 ## 订单/交易 更新
 当有新订单创建、订单有新成交或者新的状态变化时会推送此类事件
+
+**Stream 名称:** \<business\>@depth
 
 **Payload:**
 ```javascript
@@ -142,7 +151,6 @@ min -> 分钟; hour -> 小时; day -> 天; week -> 周;
     "fillSize": "100", // 本次成交数量
     "fee": "0.00115947", //本次手续费数量
     "feeUnit": "USDT", //本次手续费资产类别
-    
     "executedSize": "200", //累计成交数量
     "avgPrice":"2.4726", //累计成交部分的成交均价
     "operationResult": "SUCCESS", //处理结果 SUCCESS\FAIL
