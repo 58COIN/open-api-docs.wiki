@@ -119,7 +119,7 @@ min -> 分钟; hour -> 小时; day -> 天; week -> 周;
 
 例: **/v1/stream?streams=regular@order**
 
-**与HTTP的GET请求验签规则一致**，具体鉴权规则，请参考”[鉴权规则](https://github.com/58COIN/open-api-docs/wiki/Signature-Authentication)“
+**与Rest API的GET请求验签规则一致**，具体鉴权规则，请参考”[鉴权规则](https://github.com/58COIN/open-api-docs/wiki/Signature-Authentication)“
 
 
 **关键词**
