@@ -4,8 +4,8 @@
 
 | 业务线      |        业务线标识                  |  产品  | 是否已开放 |
 | ------------|:--------------------------------:| --------:| :-----:|
-|  定期合约    |  regular   |[合约列表]() | Y |
-|  USDT合约   | usdt     | [合约列表]()  | N |
+|  定期合约    |  regular   |[定期合约列表](https://github.com/58COIN/open-api-docs/wiki/Regular-API-Reference#定期合约产品列表) | Y |
+|  USDT合约   | usdt     | [USDT合约列表]()  | N |
 
 
 # Stream 行情接口详细定义
