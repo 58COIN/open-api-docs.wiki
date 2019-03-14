@@ -7,7 +7,6 @@
 |  定期合约    |  regular   |[定期合约列表](https://github.com/58COIN/open-api-docs/wiki/Regular-API-Reference#定期合约产品列表) | Y |
 |  USDT合约   | usdt     | [USDT合约列表]()  | N |
 |  数字合约   | swap     | [数字合约列表]()  | N |
-|  币币交易   | spot     | [币币产品列表]()  | N |
 
 # Stream 行情接口详细定义
 
