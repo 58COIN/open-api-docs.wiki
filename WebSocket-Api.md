@@ -121,7 +121,7 @@ min -> 分钟; hour -> 小时; day -> 天; week -> 周;
 例: **/v1/stream?streams=regular@order&Timestamp=1499405658657
 &Signature=/8g0icmGCLtPjpFQNq04H/w9QEzL8Qt8jRWwEMCOWiU=**
 
-具体鉴权规则，请参考”鉴权规则“
+具体鉴权规则，请参考”[鉴权规则](https://github.com/58COIN/open-api-docs/wiki/Signature-Authentication)“
 
 
 **关键词**
