@@ -12,7 +12,7 @@
 # Stream 行情接口详细定义
 
 **关键词**
-1. product代表[合约ID](#产品介绍)
+1. product代表[合约产品ID](#产品介绍)
 
 ## 按product的Ticker
 按product逐秒刷新的ticker信息
