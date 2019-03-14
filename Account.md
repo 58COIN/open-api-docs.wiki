@@ -13,7 +13,7 @@
 
 | 参数名        | 类型  | 必填  | 描述 |取值范围 |
 | ------------ |:------:| -----:| :-----:|:-----:|
-| currencyName    | String    | true  | 币种名称 |USDT等（参考 [基础数据](https://github.com/58COIN/open-api-docs/wiki/base-data)） |
+| currencyName    | String    | true  | 币种名称 |USDT等（参考 [币种信息](https://github.com/58COIN/open-api-docs/wiki/base-data#币种信息)） |
 | triggerSiteId         | int    | true  | 转出站点ID               |参考 [基础数据](https://github.com/58COIN/open-api-docs/wiki/base-data) |
 | targetSiteId    | int | true | 转入站点ID             |参考 [基础数据](https://github.com/58COIN/open-api-docs/wiki/base-data) |
 | amount    | string | true | 转账金额   | |
