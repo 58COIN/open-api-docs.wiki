@@ -16,7 +16,7 @@
 * 示例代码
 
 ## WebSocket 行情,交易 API
-* [接口说明](https://github.com/58COIN/open-api-docs/wiki/WebSocket-Api)
+* [API Reference](https://github.com/58COIN/open-api-docs/wiki/WebSocket-Api)
 * 代码示例
 
 
