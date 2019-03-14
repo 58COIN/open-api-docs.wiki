@@ -123,13 +123,14 @@ min -> 分钟; hour -> 小时; day -> 天; week -> 周;
 
 具体鉴权规则，请参考”鉴权规则“
 
+
 **关键词**
-1. business代表[业务线标识](#产品介绍)
+1. **business**代表[业务线标识](#产品介绍)
 
 ## 订单/交易 更新
 当有新订单创建、订单有新成交或者新的状态变化时会推送此类事件
 
-**Stream 名称:** \<business\>@depth
+**Stream 名称:** \<business\>@order
 
 **Payload:**
 ```javascript
