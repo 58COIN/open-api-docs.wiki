@@ -115,12 +115,11 @@ min -> 分钟; hour -> 小时; day -> 天; week -> 周;
 
 # Stream 订单接口详细定义
 订单接口属于私有类接口，需要进行鉴权验证。
-在HTTP头中以`X-58COIN-APIKEY`字段传递API-key，在 `query string` 中传递`Timestamp`参数及签名参数`Signature`
+在连接握手时，header中以`X-58COIN-APIKEY`字段传递API-key，以及`Timestamp`参数和签名参数`Signature`
 
-例: **/v1/stream?streams=regular@order&Timestamp=1499405658657
-&Signature=/8g0icmGCLtPjpFQNq04H/w9QEzL8Qt8jRWwEMCOWiU=**
+例: **/v1/stream?streams=regular@order**
 
-具体鉴权规则，请参考”[鉴权规则](https://github.com/58COIN/open-api-docs/wiki/Signature-Authentication)“
+**与HTTP的GET请求验签规则一致**，具体鉴权规则，请参考”[鉴权规则](https://github.com/58COIN/open-api-docs/wiki/Signature-Authentication)“
 
 
 **关键词**
