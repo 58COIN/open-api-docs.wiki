@@ -2,8 +2,7 @@
 ## 基本信息
 * 本篇所列出的所有wss接口为: **wss://openapi.58coin.com/v1/stream**
 * URL格式为 **/v1/stream?streams=\<streamName1\>/\<streamName2\>/\<streamName3\>**
-* 订阅组合streams时，**product是指的产品的代号（代号与产品映射关系请参考 http）**
-* stream名称中所有交易对均为**小写**
+* 建立连接时，header中添加属性“Content-Type”，值为"application/json"
 * 每个到**openapi.58coin.com**的链接有效期不超过24小时，请妥善处理断线重连。
 
 ## 心跳
