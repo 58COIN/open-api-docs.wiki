@@ -46,7 +46,7 @@
 | currencyName   | String    | 币种名称   |
 | available    | decimal | 可用金额  |
 | hold         | decimal | 冻结金额  |
-| status       | int    | 状态, 0-正常,1-冻结 |
+| status       | int    | 状态, 0-正常 |
 
 
 ### 返回结果:
