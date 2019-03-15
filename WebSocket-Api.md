@@ -21,7 +21,7 @@
 **Payload:**
 ```javascript
 {
-  "type": "kline",     // 事件类型
+  "type": "ticker",     // 事件类型
   "product": "2001",    // 产品编号
   "business": "regular", // 项目名称
   "data": {
@@ -133,7 +133,7 @@ min -> 分钟; hour -> 小时; day -> 天; week -> 周;
 **Payload:**
 ```javascript
 {
-  "type": "depth",     // 事件类型
+  "type": "order",     // 事件类型
   "business": "regular", // 项目名称
   "data":{
     "orderId": "432000907740454912", //订单ID
