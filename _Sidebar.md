@@ -5,6 +5,7 @@
 * [访问限制](https://github.com/58COIN/open-api-docs/wiki/access-limit)
 
 # 基础信息
+* [基础接口](https://github.com/58COIN/open-api-docs/wiki/base-api)
 * [基础数据](https://github.com/58COIN/open-api-docs/wiki/base-data)
 
 # 账户相关
