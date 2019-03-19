@@ -135,7 +135,7 @@ min -> 分钟; hour -> 小时; day -> 天; week -> 周;
 {
   "type": "order",     // 事件类型
   "business": "regular", // 项目名称
-  "data":{
+  "data":[{
     "orderId": "432000907740454912", //订单ID
     "side": 1, // 订单方向 1-买，2-卖
     "type": 1, // 订单类型 1-限价，2-市价
@@ -154,6 +154,6 @@ min -> 分钟; hour -> 小时; day -> 天; week -> 周;
     "avgPrice":"2.4726", //累计成交部分的成交均价
     "operationResult": "SUCCESS", //处理结果 SUCCESS\FAIL
     "reason": "" //订单失败原因
-  }
+  }]
  }
 ```
