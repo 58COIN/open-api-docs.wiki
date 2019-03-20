@@ -511,7 +511,6 @@
 | askPrice    | int | 卖一价 | |
 | bidPrice    | int | 买一价 | |
 | indexPrice    | decimal | 最新成交价 |   |
-| planId    | long | 计划委托单ID |   |
 | createdDate    | long | 创建时间 |   |
 
 ### 返回结果:
