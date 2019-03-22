@@ -539,7 +539,6 @@
         "askPrice":44,
         "bidPrice":45,
         "indexPrice":44,
-        "planId":3212421122,
         "createdDate":1540350541000,
     }]
 }
