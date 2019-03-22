@@ -164,7 +164,7 @@
 | volume     | string | 成交量 |  |
 | amount     | string | 成交金额 |  |
 | productId     | string | 合约ID |  |
-| type     | string | K线类型 |0:1分钟 1:5分钟 2:15分钟 |
+| type     | string | K线类型 | 0:1分钟 1:3分钟 2:5分钟 3:15分钟 4:30分钟 5:1小时 6:2小时 7:4小时 8:6小时 9:12小时 10:1天 11:1周 |
 | time     | string | 时间 |  |
 
 
