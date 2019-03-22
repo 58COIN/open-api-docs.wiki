@@ -107,12 +107,12 @@
 
 | 参数名        | 类型  | 描述   | 取值范围 |
 | ------------ |:----:| -----| :-----:|
-| seq   | long    | 结算标识  |   |
+| seq   | long    | 结算/交割标识  |   |
 | settlementDate   | long | 结算/交割日期 |   |
 | contractId    | long | 合约ID |   |
 | contractName    | string | 合约名称 |   |
 | settlementType    | long | 类型  | 1:结算 2:交割 |
-| settlementPrice    | decimal | 结算价格 |   |
+| settlementPrice    | decimal | 结算/交割价格 |   |
 | overLoss        | decimal | 穿仓损失 |   |
 | insuranceFund   | decimal | 保证金扣除金额 |   |
 | shareRate      | decimal | 分摊比例 |   |
@@ -526,7 +526,7 @@
         "id":102002300232,
         "userId":10223,
         "contractId":2001,
-        "contractName":BTC0726,
+        "contractName":"BTC0726",
         "priceType": 1,
         "side":2,
         "leverage":100,
@@ -796,7 +796,7 @@
         "id": 2,
         "userId": 54030,
         "contractId": 2001,
-        "contractName": BTC0726,
+        "contractName": "BTC0726",
         "priceType": 1,
         "mode": 3,
         "side": 2,
@@ -813,7 +813,7 @@
         "id": 1,
         "userId": 54030,
         "contractId": 2001,
-        "contractName": BTC0726,
+        "contractName": "BTC0726",
         "priceType": 2,
         "mode": 3,
         "side": 2,
