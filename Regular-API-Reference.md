@@ -92,7 +92,7 @@
 
 ### 结算列表
 
->GET /v1/regular/guide/settlement/list
+> GET /v1/regular/guide/settlement/list
 
 
 
@@ -108,7 +108,7 @@
 | 参数名        | 类型  | 描述   | 取值范围 |
 | ------------ |:----:| -----| :-----:|
 | seq   | long    | 结算标识  |   |
-| settlementDate   | long | 交割日期 |   |
+| settlementDate   | long | 结算/交割日期 |   |
 | contractId    | long | 合约ID |   |
 | contractName    | string | 合约名称 |   |
 | settlementType    | long | 类型  | 1:结算 2:交割 |
@@ -371,6 +371,7 @@
         "positionFrozen": 0, 
         "orderFrozen": 0,
         "realised": null,
+        "positionValue": 7.9620200,
         "risk": 0
     }
 }
