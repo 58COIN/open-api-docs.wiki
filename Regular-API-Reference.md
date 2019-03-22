@@ -600,7 +600,7 @@
         "profitRate":0.3,
         "liquidation":0,
         “liquidity”:1,
-        "createdDate":""
+        "createdDate":1553247241000
     }]
 }
 ```
