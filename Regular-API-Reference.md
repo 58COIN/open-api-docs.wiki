@@ -70,7 +70,7 @@
 	"message": null,
 	"data": [{
 		"id": 2001,
-		"name": "BTC",
+		"name": "BTC0726",
 		"unit": "usdt",
 		"value": 1,
 		"maxLeverage": 100,
