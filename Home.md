@@ -26,12 +26,10 @@
 ## 合约
 ### 定期合约 行情，交易Rest API
 * [API Reference](https://github.com/58COIN/open-api-docs/wiki/Regular-API-Reference)
-* 示例代码
+* [示例代码](https://github.com/58COIN/58coin-api-demo-java)
 
 ### WebSocket 行情,交易 API
 * [API Reference](https://github.com/58COIN/open-api-docs/wiki/WebSocket-Api)
-* 代码示例
-
-
+* [代码示例](https://github.com/58COIN/58coin-api-demo-java)
 
 
