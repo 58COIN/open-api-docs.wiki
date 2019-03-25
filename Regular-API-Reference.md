@@ -530,6 +530,7 @@
         "priceType": 1,
         "side":2,
         "leverage":100,
+        "hold":100,
         "price":22,
         "size":10,
         "executedSize":44,
