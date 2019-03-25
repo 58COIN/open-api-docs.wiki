@@ -8,7 +8,7 @@
 | 基础访问地址|适用范围|
 |------------|:----------:|
 |https://openapi.58coin.com|Rest API 接口|
-|wss://openws.58coin.com/v1/stream|Socket 接口|
+|wss://openws.58coin.com/v1/stream|WebSocket 接口|
 
 ## 快速开始
 * [Rest API简介](https://github.com/58COIN/open-api-docs/wiki/rest-Introduction)
