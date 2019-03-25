@@ -1,1 +1,27 @@
-Welcome to the open-api-docs wiki!
+用户可以在网站 **“用户中心-我的API”** 创建、删除 API-key (不要向其它人透露创建的两个秘钥，并建议隔段时间删除重建秘钥以确保安全)
+
+### 快速开始
+* [Rest API简介](https://github.com/58COIN/open-api-docs/wiki/rest-Introduction)
+* [WebSocket API简介](https://github.com/58COIN/open-api-docs/wiki/WebSocket-Introduction)
+* [签名验证](https://github.com/58COIN/open-api-docs/wiki/Signature-Authentication)
+* [访问限制](https://github.com/58COIN/open-api-docs/wiki/access-limit)
+
+### 基础信息
+* [基础接口](https://github.com/58COIN/open-api-docs/wiki/base-api)
+* [基础数据](https://github.com/58COIN/open-api-docs/wiki/base-data)
+
+### 账户相关
+* [API Reference](https://github.com/58COIN/open-api-docs/wiki/Account)
+
+### 合约
+#### 定期合约 行情，交易Rest API
+* [API Reference](https://github.com/58COIN/open-api-docs/wiki/Regular-API-Reference)
+* 示例代码
+
+#### WebSocket 行情,交易 API
+* [API Reference](https://github.com/58COIN/open-api-docs/wiki/WebSocket-Api)
+* 代码示例
+
+
+
+
