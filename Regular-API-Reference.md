@@ -389,7 +389,7 @@
 | contractId   | long    | true  | 合约ID    |
 | type         | int     | true  | 下单类型  |     | 1:限价单 2:市价单
 | side         | int     | true  | 仓位方向  |     | 1:多仓 2:空仓
-| leverage     | int     | false | 杠杆     |      | 2,3,5,10,20,33,50,100 |
+| leverage     | int     | false | 杠杆（平仓时可以不传）     |      | 2,3,5,10,20,33,50,100 |
 | size         | int     | true  | 下单数量 (手数)   |
 | price        | string  | false | 下单价格,市价单可以为空 |
 | close        | int     | false | 开平单标识 |  0   | 0:开仓 1:平仓|
