@@ -30,7 +30,7 @@
 |订单     | [/v1/regular/order/list](#委托单列表)  |GET|  委托单列表 |Y|
 |订单     | [/v1/regular/order/fill/list](#成交记录)  |GET|  成交记录  |Y|
 |仓位     | [/v1/regular/position/list](#用户仓位列表)  |GET| 用户仓位列表  |Y|
-|计划委托  | [/v1/regular/order/plan/close](#计划委托下单1)  |POST|  止盈/止损 下单 |Y|
+|计划委托  | [/v1/regular/order/plan/close](#计划委托下单)  |POST|  止盈/止损 下单 |Y|
 |计划委托  | [/v1/regular/order/plan/cancel](#计划委托撤单)  |POST|  计划委托撤单 |Y|
 |计划委托  | [/v1/regular/order/plan/cancel/batch](#计划委托批量撤单)  |POST| 计划委托批量撤单  |Y|
 |计划委托  | [/v1/regular/order/plan/list](#计划委托单列表)  |GET| 计划委托单列表  |Y|
