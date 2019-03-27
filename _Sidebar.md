@@ -12,7 +12,7 @@
 * [API Reference](https://github.com/58COIN/open-api-docs/wiki/Account)
 
 ### 合约
-#### 定期合约 行情，交易Rest API
+#### 半年合约 行情，交易Rest API
 * [API Reference](https://github.com/58COIN/open-api-docs/wiki/Regular-API-Reference)
 * [示例代码](https://github.com/58COIN/58coin-api-demo-java)
 
