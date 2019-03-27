@@ -4,7 +4,7 @@
 
 | 业务线      |        业务线标识                  |  产品链接  | 是否已开放 |
 | ------------|:--------------------------------:| --------:| :-----:|
-|  定期合约    |  regular   |[定期合约列表](https://github.com/58COIN/open-api-docs/wiki/Regular-API-Reference#定期合约产品列表) | Y |
+|  半年合约    |  regular   |[半年合约列表](https://github.com/58COIN/open-api-docs/wiki/Regular-API-Reference#半年合约产品列表) | Y |
 |  USDT合约   | usdt     | [USDT合约列表]()  | N |
 |  数字合约   | swap     | [数字合约列表]()  | N |
 
