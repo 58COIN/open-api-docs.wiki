@@ -11,6 +11,7 @@
 | XRP0726 | 2005  |
 | ETC0726 | 2006  |
 | TRX0726 | 2007  |
+| BNB1025 | 2008  |
 
 
 ## 接口列表
@@ -20,9 +21,11 @@
 |合约     | [/v1/regular/contract/list](#合约列表) |GET|  合约列表  |N|
 |合约指南  | [/v1/regular/guide/settlement/list](#结算列表) |GET|  结算列表 |N|
 |市场行情  | [/v1/regular/market/kline](#K线数据)  |GET| K线数据  |N|
-|市场行情  | [/v1/regular/market/ticker/list](#最新成交数据列表)  |GET|  最新成交数据列表 |N|
+|市场行情  | [/v1/regular/market/ticker](#最新成交数据列表)  |GET|  最新成交数据列表 |N|
 |市场行情  | [/v1/regular/market/depth](#深度数据)  |GET|  深度数据 |N|
-|账户     | [/v1/regular/account/asset](#用户资产)  |GET|  用户资产 |Y|
+|账户     | [/v1/regular/account/asset](#合约币对账户)  |GET|  合约币对账户 |Y|
+|账户     | [/v1/regular/account/wallet](#合约总账户)  |GET|  合约总账户 |Y|
+|账户     | [/v1/regular/account/transfer](#合约币对账户转账)  |POST|  合约币对账户转账 |Y|
 |交易     | [/v1/regular/order/place](#下单)  |POST|  下单 |Y|
 |交易     | [/v1/regular/order/cancel](#撤单)  |POST|  撤单 |Y|
 |交易     | [/v1/regular/order/cancel/batch](#批量撤单)  |POST|  批量撤单 |Y|
@@ -66,25 +69,25 @@
 
 ```
 {
-	"code": 0,
-	"message": null,
-	"data": [{
-		"id": 2001,
-		"name": "BTC0726",
-		"unit": "usdt",
-		"value": 1,
-		"maxLeverage": 100,
-		"maintenanceMarginRate": 0.005,
-		"takerCommision": 0.0015,
-		"makerCommision": 0.0015,
-		"liquidationLine": 0.22,
-		"intervalHour": 8,
-		"settlementBeginHour": 0,
-		"maxOrderSize": 1000000,
-		"maxOrderQuantity": 100,
-		"limitPrizeOffsetRate": 0.5,
-		"deliverDate": 1547279070000,
-	}]
+    "code": 0,
+    "message": null,
+    "data": [{
+        "id": 2001,
+        "name": "BTC0726",
+        "unit": "usdt",
+        "value": 1,
+        "maxLeverage": 100,
+        "maintenanceMarginRate": 0.005,
+        "takerCommision": 0.0015,
+        "makerCommision": 0.0015,
+        "liquidationLine": 0.22,
+        "intervalHour": 8,
+        "settlementBeginHour": 0,
+        "maxOrderSize": 1000000,
+        "maxOrderQuantity": 100,
+        "limitPrizeOffsetRate": 0.5,
+        "deliverDate": 1547279070000,
+    }]
 }
 ```
 
@@ -148,7 +151,7 @@
 
 | 参数名        | 类型  | 必填  | 描述 | 默认值 | 取值范围 |
 | ------------ |:----:| -----:| :-----| -----:| :-----|
-| product     | long | true | 合约ID |
+| contractId     | long | true | 合约ID |
 | type        | int  | true | K线类型 | | 0:1分钟 1:3分钟 2:5分钟 3:15分钟 4:30分钟 5:1小时 6:2小时 7:4小时 8:6小时 9:12小时 10:1天 11:1周 |
 | since       | long | false | 开始时间，时间戳（如果不传则取最近200条，如果传则取此时间之后所有数据）    |
 
@@ -205,13 +208,13 @@
 
 ### 最新成交数据列表
 
-> GET /v1/regular/market/ticker/list  
+> GET /v1/regular/market/ticker
 
 #### 参数:
 
 | 参数名        | 类型  | 必填  | 描述 | 默认值 | 取值范围 |
 | ------------ |:----:| -----:| :----- | :-----: | :----- |
-| contractIds     | string | false | 合约IDs,多个合约以逗号分隔 |
+| contractId     | long | true | 合约ID |
 
 #### 返回数据说明:
 
@@ -334,46 +337,103 @@
 ```
 
 
+### 合约总账户
 
-### 用户资产
-
-> GET /v1/regular/account/asset
+> GET /v1/regular/account/wallet
 
 #### 参数:
 
 | 参数名        | 类型  | 必填  | 描述 | 默认值 | 取值范围 |
 | ------------ |:----:| -----:| :-----:| -----:| :-----:|
-| contractId   | long | false | 合约ID |
+| contractId   | long | true | 合约ID |
+
 #### 返回数据说明:
 
-| 参数名        | 类型  | 描述 | 取值范围 |
-| ------------ |:----:| :-----| -----:|
-| userId        | long     | 用户ID    |  | 
-| current       | long     | 当前资产   |  | 
-| balance       | decimal  | 可开仓余额(包括浮盈)   |  | 
-| positionFrozen| decimal  | 占用保证金 |  |
-| orderFrozen   | decimal  | 冻结保证金 |  | 
-| realised      | decimal  | 已实现盈亏(从上一次结算完开始) |  | 
-| risk          | decimal  | 风险度    |  |  
-| positionValue | decimal  | 仓位价值  |  | 
+| 参数名        | 类型  | 描述  | 取值范围 |
+| ------------ |:----:| -----:| :-----:|
+| userId     | long | 用户id |  
+| balance     | decimal | 可分配金额  |  
+
+#### 返回结果:
+
+```
+{
+    "code": 0,
+    "message": "SUCCESS",
+    "data": {
+        "userId": 55228,
+        "balance": 890091
+    }
+}
+```
+
+
+### 合约币对账户
+
+> POST /v1/regular/account/asset
+
+#### 参数:
+
+| 参数名        | 类型  | 必填  | 描述 | 默认值 | 取值范围 |
+| ------------ |:----:| -----:| :-----:| -----:| :-----:|
+| contractId   | long | true | 合约ID |
+
+#### 返回数据说明:
+
+| 参数名        | 类型  | 描述  | 取值范围 |
+| ------------ |:----:| -----:| :-----:|
+| userId     | long | 用户id |  
+| current     | decimal | 当前资产 |  
+| balance     | decimal | 当前开仓可用 |  
+| positionFrozen     | decimal | 持仓占用  |  
+| orderFrozen     | decimal | 挂单冻结 |  
+| unRealised     | decimal | 持仓浮盈  |  
+| realised     | decimal | 浮盈（平仓-未结算）|  
+| positionType     | long | 仓位类型（0 全仓, 1逐仓） |  
+| liquidationPrice     | decimal | 爆仓触发价  |  
+| balanceTransferMax     | decimal | 最大可转出 |  
+
+#### 返回结果:
+
+```
+{
+    "code": 0,
+    "message": "SUCCESS",
+    "data": {
+        "userId": 55228,
+        "current": 112,
+        "balance": 112,
+        "positionFrozen": 0,
+        "orderFrozen": 0,
+        "unRealised": 0,
+        "realised": 0,
+        "positionType": 0,
+        "liquidationPrice": 0,
+        "balanceTransferMax": 112
+    }
+}
+```
+
+### 合约币对账户转账
+
+> POST /v1/regular/account/transfer
+
+#### 参数:
+
+| 参数名        | 类型  | 必填  | 描述 | 默认值 | 取值范围 |
+| ------------ |:----:| -----:| :-----:| -----:| :-----:|
+| contractId   | long | true | 合约ID |
+| action   | long | true | 操作类型：1总账户转入到子账户，2子账户转入到总账户 |
+| amount   | decimal | true | 金额 |
+
 
 #### 返回结果:
 
 
 ```
 {
-    "code": 0,
-    "message": null,
-    "data": {
-        "userId": 20005433,
-        "current": 1000,
-        "balance": 1000,
-        "positionFrozen": 0, 
-        "orderFrozen": 0,
-        "realised": null,
-        "positionValue": 7.9620200,
-        "risk": 0
-    }
+    "code": 0, 成功、失败
+    "message": "SUCCESS", 失败原因
 }
 ```
 
@@ -423,6 +483,7 @@
 | 参数名        | 类型  | 必填  | 描述 | 默认值 | 取值范围 |
 | ------------ |:------:| -----:| :-----:| :-----:| :-----:|
 | orderId      | long    | true  | 订单ID |
+| contractId      | long    | true  | 合约ID |
 
 
 ### 返回结果:
@@ -446,7 +507,7 @@
 
 | 参数名        | 类型  | 必填  | 描述 | 默认值 | 取值范围 |
 | ------------ |:------:| -----:| :-----| -----:| :-----:|
-| contractId   | long    | false  | 合约ID (不传，则是撤销全部订单)   |
+| contractId   | long    | true  | 合约ID  |
 
 
 #### 返回结果:
@@ -465,6 +526,13 @@
 ### 一键全平
 
 > POST /v1/regular/order/close/all
+
+
+#### 参数:
+
+| 参数名        | 类型  | 必填  | 描述 | 默认值 | 取值范围 |
+| ------------ |:------:| -----:| :-----| -----:| :-----:|
+| contractId   | long    | true  | 合约ID   |
 
 
 #### 返回结果:
@@ -487,7 +555,7 @@
 
 | 参数名        | 类型  | 必填  | 描述 | 默认值 | 取值范围 |
 | ------------ |:------:| -----:| :-----| -----:| :-----|
-| contractIds   | string    | false  | 合约IDs,多个合约用逗号分隔    |
+| contractId   | long    | true  | 合约ID    |
 | side          | int       | false  | 买入方向 | | 1:多仓 2:空仓 |
 | close         | int       | false  | 开平单标识  | |  0:开仓 1:平仓 |
 
@@ -555,9 +623,9 @@
 
 | 参数名        | 类型  | 必填  | 描述 | 默认值 | 取值范围 |
 | ------------ |:------:| :-----:| :-----| :-----:| :-----|
-| contractIds  | string    | false | 合约IDs,多个合约用逗号分隔    |
+| contractId  | long    | true | 合约ID   |
 | close        | int       | false | 开平单标识 | | 0:开仓 1:平仓 |
-| limit        | int       | true  | 限制数量   | 20 | 1-200 |
+| limit        | int       | false  | 限制数量   | 20 | 1-200 |
 
 #### 返回数据说明:
 
@@ -612,6 +680,14 @@
 ### 用户仓位列表
 
 > GET /v1/regular/position/list
+
+
+### 参数:
+
+| 参数名        | 类型  | 必填  | 描述 | 默认值 | 取值范围 |
+| ------------ |:------:| :-----:| :-----| :-----:| :-----|
+| contractId  | long    | true | 合约ID   |
+
 
 #### 返回数据说明:
 
@@ -714,6 +790,7 @@
 
 | 参数名        | 类型  | 必填  | 说明 |
 | ------------ |:----:| -----:| :-----:|
+| contractId   | long   | true  | 合约ID  |
 | planId       | long | true  | 计划委托单ID |
 
 #### 返回结果:
@@ -738,7 +815,7 @@
 
 | 参数名        | 类型  | 必填  | 描述 | 默认值 | 取值范围 |
 | ------------ |:----:| -----:| :-----| -----:| :-----|
-| contractId   | long | false  | 合约ID,不传撤销全部合约 |
+| contractId   | long | true  | 合约ID |
 
 ### 返回结果:
 
@@ -764,6 +841,7 @@
 
 | 参数名        | 类型  | 必填  | 描述 | 默认值 | 取值范围 |
 | ------------ |:----:| :-----:| :----- | -----:| :-----|
+| contractId   | long | true  | 合约ID |
 | limit         | int | false  | 限制条数 | 20 | 1-200 |
 
 #### 返回数据说明：
