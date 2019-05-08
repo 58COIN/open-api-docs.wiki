@@ -359,7 +359,7 @@
 ```
 {
     "code": 0,
-    "message": "SUCCESS",
+    "message": null,
     "data": {
         "userId": 55228,
         "balance": 890091
@@ -398,7 +398,7 @@
 ```
 {
     "code": 0,
-    "message": "SUCCESS",
+    "message": null,
     "data": {
         "userId": 55228,
         "current": 112,
@@ -432,8 +432,9 @@
 
 ```
 {
-    "code": 0, 成功、失败
-    "message": "SUCCESS", 失败原因
+    "code": 0,
+    "data": null,
+    "message": null,
 }
 ```
 
