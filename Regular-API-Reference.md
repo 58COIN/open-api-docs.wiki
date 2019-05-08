@@ -232,6 +232,7 @@
 | amount     | decimal | 成交金额 |  |
 | productId     | long | 合约ID |  |
 | time     | long | 时间 |  |
+| createdDate     | long | 创建时间 |  |
 
 #### 返回结果:
 
