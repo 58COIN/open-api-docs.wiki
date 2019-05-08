@@ -86,7 +86,7 @@
         "maxOrderSize": 1000000,
         "maxOrderQuantity": 100,
         "limitPrizeOffsetRate": 0.5,
-        "deliverDate": 1547279070000,
+        "deliverDate": 1547279070000
     }]
 }
 ```
@@ -427,8 +427,8 @@
 ```
 {
     "code": 0,
-    "data": null,
-    "message": null,
+    "data": {},
+    "message": null
 }
 ```
 
