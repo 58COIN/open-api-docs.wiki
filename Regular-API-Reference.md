@@ -370,7 +370,7 @@
 
 ### 合约币对账户
 
-> POST /v1/regular/account/asset
+> GET /v1/regular/account/asset
 
 #### 参数:
 
