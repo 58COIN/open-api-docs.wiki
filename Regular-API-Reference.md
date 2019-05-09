@@ -602,7 +602,7 @@
         "askPrice":44,
         "bidPrice":45,
         "indexPrice":44,
-        "createdDate":1540350541000,
+        "createdDate":1540350541000
     }]
 }
 ```
