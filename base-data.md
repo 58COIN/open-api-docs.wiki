@@ -10,6 +10,12 @@
 | 币种     |是否开放|
 | ------:| :----------:| 
 |   USDT  | Y  |
-|   BTC  | N  |
-|   EOS  | N  |
-|   DASH  | N  |
+|   BTC  | Y  |
+|   ETH  | Y  | 
+|   EOS  | Y  |
+|   DASH  | Y  |
+|   LTC  | Y  | 
+|   ETC  | Y  | 
+|   XRP  | Y  | 
+|   BCH  | Y  | 
+|   58B  | Y  |
