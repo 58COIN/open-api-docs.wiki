@@ -1,4 +1,4 @@
-官网地址： **https://www.58coin.com**
+官网地址： **https://www.58ex.com**
 
 用户可以在网站 **“开发者工具-API管理”** 创建、删除 API-key (不要向其它人透露创建的两个秘钥，并建议隔段时间删除重建秘钥以确保安全)
 
@@ -7,8 +7,8 @@
 
 | 基础访问地址|适用范围|
 |------------|:----------:|
-|https://openapi.58coin.com|Rest API 接口|
-|wss://openws.58coin.com/v1/stream|WebSocket 接口|
+|https://openapi.58ex.com|Rest API 接口|
+|wss://openws.58ex.com/v1/stream|WebSocket 接口|
 
 ## 快速开始
 * [Rest API简介](https://github.com/58COIN/open-api-docs/wiki/rest-Introduction)
