@@ -1,9 +1,9 @@
 # WebSocket简介
 ## 基本信息
-* 本篇所列出的所有wss接口为: **wss://openws.58coin.com/v1/stream**
+* 本篇所列出的所有wss接口为: **wss://openws.58ex.com/v1/stream**
 * URL格式为 **/v1/stream?streams=\<streamName1\>/\<streamName2\>/\<streamName3\>**
 * 建立连接时，header中添加属性“Content-Type”，值为"application/json"
-* 每个到**openws.58coin.com**的链接有效期不超过24小时，请妥善处理断线重连。
+* 每个到**openws.58ex.com**的链接有效期不超过24小时，请妥善处理断线重连。
 
 ## 心跳
 
