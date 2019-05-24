@@ -21,4 +21,4 @@ WebSocket API 支持单向心跳，Client 发起 ping message，Server 返回 po
 
 ## 数据压缩
 
-WebSocket API 返回的所有数据都进行了 ZIP 压缩，需要 client 在收到数据之后解压，解压方式可以参考实例([点这里](https://github.com/58COIN/58coin-api-demo-java/blob/master/src/main/java/com/_58coin/api/client/util/ZipUtil.java))。
+WebSocket API 返回的所有数据都进行了 ZIP 压缩，需要 client 在收到数据之后解压，解压方式可以参考实例([点这里](https://github.com/58COIN/58coin-api-demo-java/blob/master/58coin-api-demo-regular/src/main/java/com/coin58/api/client/util/ZipUtil.java))。
