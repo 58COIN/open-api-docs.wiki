@@ -133,12 +133,43 @@
 | amount | string |  | 买卖的数量（限价单必传） |
 | amount | string |  | 买卖的数量（市价单必传） |
 
+##### 返回数据说明
+
+| 参数名| 类型| 描述 | 取值范围|
+|:- |:- |:- |:- |
+| order_id | string | 订单id |  |
+| client_oid | string | 自定义订单id |  |
+| symbol | string | 交易对 |  |
+| type | string | 下单类型 | "limit"、"market" |
+| side | string | 方向 | "buy"、"sell" |
+| price | string |价格 |  |
+| amount | string | 数量 |  |
+| base_filled | string | 基准货币已成交数量 |  |
+| quote_filled | string | 计价货币已成交数量 |  |
+| status | string | 订单状态 | "received" |
+| created_time | string | 下单时间 |  |
+
+
+
 #### 返回数据示例
 
 ```
 {
     "code": 0,
-    "message": null
+    "message": "SUCCESS",
+    "data": {
+        "order_id": "1411881",
+        "client_oid": null,
+        "symbol": "btc_usdt",
+        "type": "limit",
+        "side": "buy",
+        "price": "4064",
+        "amount": "1",
+        "base_filled": "0.0",
+        "quote_filled": "0.0",
+        "status": "received",
+        "created_time": "1560414609445"
+    }
 }
 ```
 
