@@ -86,7 +86,7 @@ min -> 分钟; hour -> 小时; day -> 天; week -> 周;
 ```
 
 ## 深度信息stream
-每秒推送orderbook的部分挡数（默认5挡）（如果有）
+每秒推送orderbook的部分挡数（默认10挡）（如果有）
 
 **Stream 名称:** \<product\>@depth
 
