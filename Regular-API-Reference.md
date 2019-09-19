@@ -5,13 +5,13 @@
 
 | 合约名称 | 合约Id |
 | -----   |:-----:|
-| BTC0726 | 2001  |
-| EOS0726 | 2002  |
-| ETH0726 | 2003  |
-| LTC0726 | 2004  |
-| XRP0726 | 2005  |
-| ETC0726 | 2006  |
-| TRX0726 | 2007  |
+| BTC1025 | 2001  |
+| EOS1025 | 2002  |
+| ETH1025 | 2003  |
+| LTC1025 | 2004  |
+| XRP1025 | 2005  |
+| ETC1025 | 2006  |
+| TRX1025 | 2007  |
 | BNB1025 | 2008  |
 
 ----
@@ -39,6 +39,7 @@
 |计划委托  | [/v1/regular/order/plan/cancel](#计划委托撤单)  |POST|  计划委托撤单 |Y|
 |计划委托  | [/v1/regular/order/plan/cancel/batch](#计划委托批量撤单)  |POST| 计划委托批量撤单  |Y|
 |计划委托  | [/v1/regular/order/plan/list](#计划委托单列表)  |GET| 计划委托单列表  |Y|
+|账单     | [/v1/regular/ledger/list](#账单列表)  |GET| 账单列表  |Y|
 
 
 ### 合约列表
@@ -901,5 +902,61 @@
         "createdDate": 1544528830000,
         "modifyDate": 1544531900000
     }]
+}
+```
+### 账单列表
+
+> GET /v1/regular/ledger/list
+
+#### 参数:
+
+| 参数名        | 类型  | 必填  | 描述 | 默认值 | 取值范围 |
+| ------------ |:----:| :-----:| :----- | -----:| :-----|
+| action       | int  | false  | 账单类型 |  | 0:买,1:卖,2:转入,3:转出,20:爆仓,27:每周结算,28:交割,30:子账户的转入记录,31:子账户的转出记录 |
+| startDate    | long | false  | 开始时间,时间戳 |  |  |
+| endDate      | long | false  | 结束时间,时间戳 |  |  |
+| contractId   | long | false  | 合约Id  |  |  |
+| curPage      | int  | false  | 当前页  | 1  | 可以查到最近30天数据 |
+| pageSize     | int  | false  | 每页条数  | 10  | 1~100 |
+
+
+
+#### 返回数据说明：
+
+| 参数名        | 类型  | 描述 | 取值范围 |
+| ------------ |:----:| :-----| :-----| 
+| id           | long    | ID |   |
+| userId       | long    | 用户ID |   |
+| contractId   | long    | 合约ID |   |
+| contractName | string  | 合约名称 |   |
+| action       | int     | 账单类型 |    |
+| amount       | decimal | 流水金额 |   |
+| fee          | decimal | 手续费   |  |
+| realised     | decimal | 已实现 |   |
+| oldBalance   | decimal | 交易变化前账户余额 |   |
+| newBalance   | decimal | 交易变化后余额 |   |
+| createdDate  | long    | 创建时间 |   |
+
+#### 返回结果:
+
+```
+{
+  "code": 0,
+  "message": "SUCCESS",
+  "data": [
+    {
+      "id": 547925677526269950,
+      "userId": 50752,
+      "action": 27,
+      "contractId": 2001,
+      "contractName": "BTC1025",
+      "amount": 188.88343564,
+      "fee": 0,
+      "realised": 190.84032,
+      "oldBalance": 1994.56153716,
+      "newBalance": 2183.4449728,
+      "createdDate": 1565317831000
+    }
+  ]
 }
 ```
