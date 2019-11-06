@@ -696,8 +696,8 @@
 | userId            | long    | 用户ID  |
 | contractId        | long    | 合约ID  |
 | leverage          | int    | 杠杆  |
-| positionType      | int    | 仓位类型 | | 0:全仓 1:逐仓  |
-| side              | int    | 仓位方向 | | 1:多仓 2:空仓  |
+| positionType      | int    | 仓位类型 |  0:全仓 1:逐仓  |
+| side              | int    | 仓位方向 |  1:多仓 2:空仓  |
 | entryPrice        | decimal    | 开仓均价  |
 | liquidationPrice  | decimal    | 爆仓价格  |
 | unRealised        | decimal    | 未实现盈亏  |
