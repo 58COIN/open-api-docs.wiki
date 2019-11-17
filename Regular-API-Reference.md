@@ -34,6 +34,7 @@
 |交易     | [/v1/regular/order/close/all](#一键全平)  |POST|  一键全平 |Y|
 |订单     | [/v1/regular/order/list](#委托单列表)  |GET|  委托单列表 |Y|
 |订单     | [/v1/regular/order/fill/list](#成交记录)  |GET|  成交记录  |Y|
+|订单     | [/v1/regular/order/finish](#已完成订单信息)  |GET|  已完成订单信息  |Y|
 |仓位     | [/v1/regular/position/list](#用户仓位列表)  |GET| 用户仓位列表  |Y|
 |计划委托  | [/v1/regular/order/plan/close](#止盈止损下单)  |POST|  止盈/止损下单 |Y|
 |计划委托  | [/v1/regular/order/plan/cancel](#计划委托撤单)  |POST|  计划委托撤单 |Y|
@@ -671,7 +672,71 @@
 }
 ```
 
+### 已完成订单信息
 
+> GET /v1/regular/order/finish
+
+### 参数:
+
+| 参数名        | 类型  | 必填  | 描述 | 默认值 | 取值范围 |
+| ------------ |:------:| -----:| :-----| -----:| :-----|
+| orderId     | long    | true  | 订单Id    |
+
+#### 返回数据说明:
+
+| 参数名        | 类型  | 描述   | 取值范围 |
+| ------------ |:----:| :-----| :-----:|
+| id    | string | 订单ID |   |
+| userId    | long | 用户ID |   |
+| contractId    | long | 合约ID |   |
+| contractName    | string | 合约名称 |   |
+| priceType    | int | 类型  |  1:限价 2:市价  |
+| side    | int | 仓位方向 | 1:多仓 2:空仓  |
+| hold    | decimal | 下单冻结金额 |  |
+| leverage    | int | 杠杆 |   |
+| price    | decimal | 下单价格 |   |
+| size    | int | 下单数量 |   |
+| avgPrice  | decimal | 平均成交价格 |   |
+| executedSize    | int | 已成交数量 |   |
+| status    | int | 订单状态 | 2:完全成交  3:已撤销 4:失败 |  
+| liquidation    | int | 爆仓单标识 | 0:非爆仓单  1:爆仓单   |
+| close    | int | 开平单标识 |  0:开仓单 1:平仓单 |
+| askPrice    | decimal | 卖一价 | |
+| bidPrice    | decimal | 买一价 | |
+| indexPrice    | decimal | 最新成交价 |   |
+| createdDate    | long | 创建时间 |   |
+
+### 返回结果:
+
+ 
+
+```
+{
+    "code": 0,
+    "message": null,
+    "data": {
+        "id":“102002300232”,
+        "userId":10223,
+        "contractId":2001,
+        "contractName":"BTC0726",
+        "priceType": 1,
+        "side":2,
+        "leverage":100,
+        "hold":100,
+        "price":22,
+        "size":10,
+        "avgPrice":22,
+        "executedSize":44,
+        "status":0,
+        "liquidation":0,
+        "close":0,
+        "askPrice":44,
+        "bidPrice":45,
+        "indexPrice":44,
+        "createdDate":1540350541000
+    }
+}
+```
 
 
 ### 用户仓位列表
