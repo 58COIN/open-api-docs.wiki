@@ -4,7 +4,7 @@
 
 | 业务线      |        业务线标识                  |  产品链接  | 是否已开放 |
 | ------------|:--------------------------------:| --------:| :-----:|
-|  交割合约    |  regular   |[交割合约列表](https://github.com/58COIN/open-api-docs/wiki/Regular-API-Reference#交割合约产品列表) | Y |
+|  季度合约    |  regular   |[季度合约列表](https://github.com/58COIN/open-api-docs/wiki/Regular-API-Reference#季度合约产品列表) | Y |
 |  币币交易    |  spot   |[币币交易列表](https://github.com/58COIN/open-api-docs/wiki/Spot-API-Reference#币币合约产品列表) | Y(挂撤单接口暂时关闭) |
 |  USDT合约   | usdt     | [USDT合约列表]()  | N |
 |  数字合约   | swap     | [数字合约列表]()  | N |
