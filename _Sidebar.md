@@ -18,11 +18,14 @@
 #### USDT合约 行情 Rest API
 * [API Reference](https://github.com/58COIN/open-api-docs/wiki/Future-API-Reference)
 * [示例代码](https://github.com/58COIN/58coin-api-demo-java/tree/master/58coin-api-demo-future)
+#### 币本位合约 行情 Rest API
+* [API Reference](https://github.com/58COIN/open-api-docs/wiki/Swaps-API-Reference)
+* [示例代码](https://github.com/58COIN/58coin-api-demo-java/tree/master/58coin-api-demo-swaps)
 
 ### 现货
 #### 币币 行情，交易Rest API
 * [API Reference](https://github.com/58COIN/open-api-docs/wiki/Spot-API-Reference)
-* [示例代码](https://github.com/58COIN/58coin-api-demo-java)
+* [示例代码](https://github.com/58COIN/58coin-api-demo-java/tree/master/58coin-api-demo-spot)
 
 ### WebSocket 行情,交易 API
 * [API Reference](https://github.com/58COIN/open-api-docs/wiki/WebSocket-Api)
