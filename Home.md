@@ -39,7 +39,7 @@
 * [API Reference](https://github.com/58COIN/open-api-docs/wiki/Spot-API-Reference)
 * [示例代码](https://github.com/58COIN/58coin-api-demo-java/tree/master/58coin-api-demo-spot)
 
-### WebSocket 行情,交易 API
+## WebSocket 行情,交易 API
 * [API Reference](https://github.com/58COIN/open-api-docs/wiki/WebSocket-Api)
 * [代码示例](https://github.com/58COIN/58coin-api-demo-java)
 
