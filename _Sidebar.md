@@ -15,7 +15,7 @@
 #### 季度合约 行情，交易Rest API
 * [API Reference](https://github.com/58COIN/open-api-docs/wiki/Regular-API-Reference)
 * [示例代码](https://github.com/58COIN/58coin-api-demo-java)
-#### 季度合约 行情，交易Rest API
+#### USDT合约 行情，交易Rest API
 * [API Reference](https://github.com/58COIN/open-api-docs/wiki/Future-API-Reference)
 * [示例代码](https://github.com/58COIN/58coin-api-demo-java)
 
