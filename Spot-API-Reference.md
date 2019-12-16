@@ -23,8 +23,8 @@
 |:- |:- |:- |:-|:- |
 | 产品列表 | [/v1/spot/product/list](#获取所有交易对信息) | GET | 交易对列表  | N  |
 | 账户 | [/v1/spot/my/accounts](#获取币币交易账户的资产列表) | GET | 查询账户  | Y  |
-| 交易 | [/v1/spot/my/order/place](#下单) | POST | 下单  | Y  |
-| 交易 | [/v1/spot/my/order/cancel](#撤单) | POST | 撤单  | Y  |
+| 交易 | [/v1/spot/my/order/place](#下单) | POST | 下单（暂停开放）  | Y  |
+| 交易 | [/v1/spot/my/order/cancel](#撤单) | POST | 撤单（暂停开放）  | Y  |
 | 订单 | [/v1/spot/my/order](#查询订单) | GET | 查询订单 | Y  |
 | 订单 | [/v1/spot/my/orders](#查询所有订单) | GET | 查询所有订单 | Y  |
 | 订单 | [/v1/spot/my/trades](#查询历史成交) | GET | 查询历史成交 | Y  |
