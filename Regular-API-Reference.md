@@ -5,14 +5,14 @@
 
 | 合约名称 | 合约Id |
 | -----   |:-----:|
-| BTC1025 | 2001  |
-| EOS1025 | 2002  |
-| ETH1025 | 2003  |
-| LTC1025 | 2004  |
-| XRP1025 | 2005  |
-| ETC1025 | 2006  |
-| TRX1025 | 2007  |
-| BNB1025 | 2008  |
+| BTC0327 | 2001  |
+| EOS0327 | 2002  |
+| ETH0327 | 2003  |
+| LTC0327 | 2004  |
+| XRP0327 | 2005  |
+| ETC0327 | 2006  |
+| TRX0327 | 2007  |
+| BNB0327 | 2008  |
 
 ----
 
@@ -23,8 +23,9 @@
 |合约     | [/v1/regular/contract/list](#合约列表) |GET|  合约列表  |N|
 |合约指南  | [/v1/regular/guide/settlement/list](#结算列表) |GET|  结算列表 |N|
 |市场行情  | [/v1/regular/market/kline](#K线数据)  |GET| K线数据  |N|
-|市场行情  | [/v1/regular/market/ticker](#最新成交数据列表)  |GET|  最新成交数据列表 |N|
+|市场行情  | [/v1/regular/market/ticker](#最新行情数据)  |GET|  最新行情数据 |N|
 |市场行情  | [/v1/regular/market/depth](#深度数据)  |GET|  深度数据 |N|
+|市场行情  | [/v1/regular/market/trades](#最新成交记录)  |GET|  最新成交记录 |N|
 |账户     | [/v1/regular/account/asset](#合约币对账户)  |GET|  合约币对账户 |Y|
 |账户     | [/v1/regular/account/wallet](#合约总账户)  |GET|  合约总账户 |Y|
 |账户     | [/v1/regular/account/transfer](#合约币对账户转账)  |POST|  合约币对账户转账 |Y|
@@ -210,7 +211,7 @@
 
 
 
-### 最新成交数据列表
+### 最新行情数据
 
 > GET /v1/regular/market/ticker
 
@@ -341,6 +342,61 @@
 }
 ```
 
+### 最新成交记录
+
+> GET /v1/regular/market/trades
+
+#### 参数:
+
+| 参数名        | 类型  | 必填  | 描述 | 默认值 | 取值范围 |
+| ------------ |:----:| :-----:| :----- | -----:| :-----|
+| contractId   | long | false  | 合约Id  | 默认所有 |  |
+
+
+
+#### 返回数据说明：
+
+| 参数名        | 类型  | 描述 | 取值范围 |
+| ------------ |:----:| :-----| :-----| 
+| side         | int     | 方向 | 1：买，2：卖  |
+| size         | int     | 数量 |    |
+| price        | decimal | 价格 |   |
+| createdDate  | long    | 创建时间 |   |
+
+#### 返回结果:
+
+```
+{
+  "code": 0,
+  "message": "SUCCESS",
+  "data": [
+    {
+      "size": 100,
+      "price": 7221.92,
+      "side": 1,
+      "createdDate": 1577357172354
+    },
+    {
+      "size": 2400,
+      "price": 7221.92,
+      "side": 2,
+      "createdDate": 1577357172353
+    },
+    {
+      "size": 91,
+      "price": 7493.38,
+      "side": 1,
+      "createdDate": 1577272881529
+    },
+    {
+      "size": 101,
+      "price": 7493.38,
+      "side": 2,
+      "createdDate": 1577272881528
+    }
+  ]
+}
+```
 
 ### 合约总账户
 
