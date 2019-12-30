@@ -21,8 +21,9 @@
 | ----- |:------| :-----: | :----- | :-----:|
 |合约     | [/v1/usdt/contract/list](#合约列表) |GET|  合约列表  |N|
 |市场行情  | [/v1/usdt/market/kline](#K线数据)  |GET| K线数据  |N|
-|市场行情  | [/v1/usdt/market/ticker](#最新行情数据列表)  |GET|  最新行情数据列表 |N|
+|市场行情  | [/v1/usdt/market/ticker](#最新行情数据)  |GET|  最新行情数据 |N|
 |市场行情  | [/v1/usdt/market/depth](#深度数据)  |GET|  深度数据 |N|
+|市场行情  | [/v1/usdt/market/trades](#最新交易记录) |GET|  最新交易记录 |N|
 
 ### 合约列表
 
@@ -135,7 +136,7 @@
 ```
 
 
-### 最新行情数据列表
+### 最新行情数据
 
 > GET /v1/usdt/market/ticker  
 
@@ -263,5 +264,61 @@
             ["153", "30"],
             ["158", "30"]
     ]}
+}
+```
+
+### 最新交易记录
+
+> GET /v1/usdt/market/trades
+
+#### 参数:
+
+| 参数名        | 类型  | 必填  | 描述 | 默认值 | 取值范围 |
+| ------------ |:----:| :-----:| :----- | -----:| :-----|
+| contractId   | long | false  | 合约Id  |  |  |
+
+
+
+#### 返回数据说明：
+
+| 参数名        | 类型  | 描述 | 取值范围 |
+| ------------ |:----:| :-----| :-----| 
+| side         | int     | 方向 | 1：买，2：卖  |
+| size         | int     | 数量 |    |
+| price        | decimal | 价格 |   |
+| createdDate  | long    | 创建时间 |   |
+
+#### 返回结果:
+
+```
+{
+  "code": 0,
+  "message": "SUCCESS",
+  "data": [
+    {
+      "size": 100,
+      "price": 7221.92,
+      "side": 1,
+      "createdDate": 1577357172354
+    },
+    {
+      "size": 2400,
+      "price": 7221.92,
+      "side": 2,
+      "createdDate": 1577357172353
+    },
+    {
+      "size": 91,
+      "price": 7493.38,
+      "side": 1,
+      "createdDate": 1577272881529
+    },
+    {
+      "size": 101,
+      "price": 7493.38,
+      "side": 2,
+      "createdDate": 1577272881528
+    }
+  ]
 }
 ```
