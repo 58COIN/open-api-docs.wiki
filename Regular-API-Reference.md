@@ -25,7 +25,7 @@
 |市场行情  | [/v1/regular/market/kline](#K线数据)  |GET| K线数据  |N|
 |市场行情  | [/v1/regular/market/ticker](#最新行情数据)  |GET|  最新行情数据 |N|
 |市场行情  | [/v1/regular/market/depth](#深度数据)  |GET|  深度数据 |N|
-|市场行情  | [/v1/regular/market/trades](#最新成交记录)  |GET|  最新成交记录 |N|
+|市场行情  | [/v1/regular/market/trades](#最新交易记录)  |GET|  最新交易记录 |N|
 |账户     | [/v1/regular/account/asset](#合约币对账户)  |GET|  合约币对账户 |Y|
 |账户     | [/v1/regular/account/wallet](#合约总账户)  |GET|  合约总账户 |Y|
 |账户     | [/v1/regular/account/transfer](#合约币对账户转账)  |POST|  合约币对账户转账 |Y|
@@ -342,7 +342,7 @@
 }
 ```
 
-### 最新成交记录
+### 最新交易记录
 
 > GET /v1/regular/market/trades
 
