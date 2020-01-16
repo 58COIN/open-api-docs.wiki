@@ -7,6 +7,8 @@
 
 ## 心跳
 
+备注：此心跳机制即将废除，请兼容即将上线的心跳机制
+
 WebSocket API 支持单向心跳，Client 发起 ping message，Server 返回 pong message。
 
 **WebSocket Client 发送心跳：**
@@ -19,7 +21,7 @@ WebSocket API 支持单向心跳，Client 发起 ping message，Server 返回 po
 
 注：每1分钟，客户端应向服务端发送ping帧，服务端回复pong帧，如果客户端超过5分钟没有发送ping帧，那么服务端会主动断开链接。
 
-**心跳禁止即将修改为以下规则（预计上线日期2020年01月19日）：**
+## 心跳机制即将修改为以下规则（预计上线日期2020年01月19日）：
 
 WebSocket API 支持单向心跳，Server 发起 ping message，Client 返回 pong message。 
 
