@@ -37,7 +37,7 @@ WebSocket API 支持单向心跳，Server 发起 ping message，Client 返回 po
 
 "pong"操作返回数据里面的"ts"的值为"ping"推送收到的"ts"值
 
-WebSocket Client 和 WebSocket Server 建⽴立连接之后，WebSocket Server 每隔 5s(这个频率可能会变化) 会向 WebSocket Client 发起⼀一次⼼心跳，如果客户端超过3分钟(这个时间有可能会变化)没有发送ping帧，那么服务端会主动断开链接。
+WebSocket Client 和 WebSocket Server 建⽴立连接之后，WebSocket Server 每隔 5s(这个频率可能会变化) 会向 WebSocket Client 发起⼀次心跳，WebSocket Client发送最近2次心跳message中的其中一个ping的值，WebSocket Server都会保持WebSocket连接，如果客户端超过3分钟(这个时间有可能会变化)没有发送ping帧，那么服务端会主动断开链接。
 
 ## 数据压缩
 
