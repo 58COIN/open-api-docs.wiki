@@ -5,14 +5,14 @@
 
 | 合约名称 | 合约Id |
 | -----   |:-----:|
-| BTCUSD | 1  |
-| EOSUSD | 2  |
-| ETHUSD | 4  |
-| LTCUSD | 5  |
-| XRPUSD | 6  |
-| ETCUSD | 7  |
-| DASHUSD | 8  |
-| BCHUSD | 9  |
+| BTCUSD | 101  |
+| EOSUSD | 102  |
+| ETHUSD | 104  |
+| LTCUSD | 105  |
+| XRPUSD | 106  |
+| ETCUSD | 107  |
+| DASHUSD | 108  |
+| BCHUSD | 109  |
 
 ## 接口列表
 
