@@ -1,3 +1,12 @@
+## 接口列表
+
+| 业务类型 | 请求方法 | 请求类型 | 描述 | 需要鉴权 | 
+| ----- |:------| :-----: | :----- | :-----:|
+|合约     | [/v1/mix/contract/list](#合约列表) |GET|  合约列表  |N|
+|市场行情  | [/v1/mix/market/kline](#K线数据)  |GET| K线数据  |N|
+|市场行情  | [/v1/mix/market/ticker](#最新行情数据)  |GET|  最新行情数据 |N|
+|市场行情  | [/v1/mix/market/depth](#深度数据)  |GET|  深度数据 |N|
+|市场行情  | [/v1/mix/market/trades](#最新交易记录) |GET|  最新交易记录 |N|
 
 ## 合约列表
 
@@ -5,6 +14,22 @@
 
 ### 参数:
 无
+
+#### 返回数据说明：
+
+| 参数名        | 类型  | 描述  | 取值范围 |
+| ------------ |:------:| :-----| :-----:|
+| seq  |  long  | 合约ID   |  |
+| name  |  string  | 合约名称 |  |
+| currencyId  |  string  | 币种id |  |
+| value  |  decimal  | 合约乘数，例如 一手=0.1个btc |  |
+| maxLeverage  |  int  | 合约最大杠杆 |  |
+| maintenanceMarginRate  |  decimal  | 维持保证金率 |  |
+| takerCommision  |  decimal  | taker默认手续费 |  |
+| makerCommision  |  decimal  | maker默认手续费 |  |
+| liquidationLine  |  decimal  | 强平线 |  |
+| maxOrderSize  |  int  | 订单最大手数 |  |
+| maxOrderQuantity  |  int  | 订单最大数量 |  |
 
 ### 返回结果:
 
@@ -14,17 +39,17 @@
   "message": "SUCCESS",
   "data": [
     {
-      "seq": 4001,//合约id
-      "name": "BTCMIX 永续",//合约id
-      "currencyId": 1,//币种id
-      "value": 0.002,//合约乘数
-      "maxLeverage": 149,//最大杠杆
-      "takerCommision": 0.0003,//taker手续费率
-      "makerCommision": 0.00015,//maker手续费
-      "maintenanceMarginRate": 0.005,//维持保证金率
-      "liquidationLine": 1,//强平线
-      "maxOrderSize": 10000000,//订单最大手数
-      "maxOrderQuantity": 50//最大订单数
+      "seq": 4001,
+      "name": "BTCMIX 永续",
+      "currencyId": 1,
+      "value": 0.002,
+      "maxLeverage": 149,
+      "takerCommision": 0.0003,
+      "makerCommision": 0.00015,
+      "maintenanceMarginRate": 0.005,
+      "liquidationLine": 1,
+      "maxOrderSize": 10000000,
+      "maxOrderQuantity": 50
     },
     {
       "seq": 4002,
