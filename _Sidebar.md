@@ -22,7 +22,6 @@
 * [API Reference](https://github.com/58COIN/open-api-docs/wiki/Swaps-API-Reference)
 * [示例代码](https://github.com/58COIN/58coin-api-demo-java/tree/master/58coin-api-demo-swaps)
 #### 混合合约 行情 Rest API
-* [MIX API Reference]
 * [MIX API Reference](https://github.com/58COIN/open-api-docs/wiki/Mix-API-Reference)
 * [示例代码](https://github.com/58COIN/58coin-api-demo-java/tree/master/58coin-api-demo-mix)
 ### 现货
