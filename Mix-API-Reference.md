@@ -8,7 +8,8 @@
 
 ### 返回结果:
 
-```{
+```
+{
   "code": 0,
   "message": "SUCCESS",
   "data": [
@@ -39,7 +40,8 @@
       "maxOrderQuantity": 50
     }
   ]
-}```
+}
+```
 
 ## K线接口
 
